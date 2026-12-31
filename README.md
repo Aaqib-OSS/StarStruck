@@ -221,6 +221,6 @@ Every star helps other developers discover zero-rate-limit profile cards.
 ---
 
 <p align="center">
-  Crafted with ✨ by <a href="https://github.com/AkulTyagi">Akul Tyagi</a> and amazing open-source contributors.<br/>
+  Crafted with ✨ by <a href="https://github.com/AkulTyagi11">Akul Tyagi</a> and amazing open-source contributors.<br/>
   Distributed under the <a href="LICENSE">MIT License</a>.
 </p>
